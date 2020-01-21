@@ -6,3 +6,5 @@ Figured I'd take a minute to jot down a couple things that I've learnt from tryi
 So, the first bit of wisdom I've learnt. Django is composed of 'apps' which are are discrete web applications but may interconnect. This explains the initially arbitrary distinction between the 'RIGS' and 'PyRIGS' folders - 'RIGS' contains rigboard-specific code whilst 'PyRIGS' contains code for common stuff such as user accounts. 
 
 That's all for now. Very much WIP :)
+
+- AJJ 
