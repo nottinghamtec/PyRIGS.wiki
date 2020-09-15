@@ -1,6 +1,3 @@
-### What is this repository for? ###
-When a significant feature is developed on a branch, raise a pull request and it can be reviewed before being put into production.
-
 Most of the documents here assume a basic knowledge of how Python and Django work (hint, if I don't say something, Google it, you will find 10000's of answers). The documentation is purely to be specific to TEC's application of the framework.
 
 ### Editing ###
@@ -13,7 +10,7 @@ Please contact TJP for details on how to acquire these.
 ### Python Environment ###
 Whilst the Python version used is not critical to the running of the application, using the same version usually helps avoid a lot of issues. Orginally written with the C implementation of Python 2 (CPython 2, specifically the Python 2.7 standard), the application now runs in Python 3.
 
-Once you have your Python distribution installed, go ahead an follow the steps to set up a virtualenv, which will isolate the project from the system environment.
+Once you have your Python distribution installed, go ahead and follow the steps to set up a virtualenv, which will isolate the project from the system environment.
 
 #### PyCharm ####
 If you are using the prefered PyCharm IDE, then this should be quite easy.
