@@ -62,8 +62,9 @@ python manage.py runserver
 ```
 Please refer to Django documentation for a full list of options available here.
 
-### Development using docker ###
 
+
+### Development using Docker ###
 ```
 docker build . -t pyrigs
 docker run -it --rm -p=8000:8000 -v $(pwd):/app pyrigs
