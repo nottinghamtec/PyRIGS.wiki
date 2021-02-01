@@ -4,5 +4,6 @@ The steps to setup the new system are as follows
 3. `pip3 install -r requirements.txt`
 4. Install NPM and Gulp
 5. ```npm install && gulp build```
+6. ```python manage.py migrate && python manage.py generateSampleData``` to populate the database
 
 From then on you can run ```gulp watch``` to activate a live reloading development server. The livereload should also pickup on any JS/SCSS changes and automatically build them for you. 
