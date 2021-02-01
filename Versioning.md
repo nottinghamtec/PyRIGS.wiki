@@ -1,0 +1,3 @@
+Our versioning module is build on top of [django-reversion](https://django-reversion.readthedocs.io/en/stable/). Reversion handles all the heavy lifting of actually creating the revisions. What it does not do by default is version comparison of the type that's present throughout PyRIGS. So we have custom logic for this in versioning/versioning.py. 
+
+This compares model fields, and sometimes related models, like payments for invoices: it recurses one level to do this. 
