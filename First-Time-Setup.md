@@ -1,8 +1,7 @@
 The steps to setup the new system are as follows
-1. Clone the repo, cd into it
-2. Create and activate a virtualenv per the instructions on the other page
+1. Install Pipenv, NPM and Gulp
+2. Clone the repo, cd into it
 3. `pipenv install`
-4. Install NPM and Gulp
 5. ```npm install && gulp build```
 6. ```python manage.py migrate && python manage.py generateSampleData``` to populate the database
 
